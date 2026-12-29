@@ -49,7 +49,7 @@ Run code quality checks:
 ```bash
 uv run --locked ruff check .
 uv run --locked ruff format --check .
-uv run --locked mypy app tests
+uv run --locked mypy .
 ```
 
 ## Data Disclaimer
@@ -58,4 +58,3 @@ This project uses synthetic product documentation and
 fictional business scenarios for demonstration and evaluation.
 
 No proprietary company documents or customer data are included.
-EOF
