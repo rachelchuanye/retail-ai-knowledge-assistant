@@ -1,0 +1,192 @@
+{
+  "D01": {
+    "path": "data/synthetic_documents/D01_Edge_Product_Datasheet.pdf",
+    "product": "RV-Edge",
+    "version": "2.0",
+    "access_level": "public",
+    "sha256": "4b5ccd248dd7e0149e296087bd96c56322bea7708319608100d87db62d9f0ae1",
+    "sections": {
+      "D01.1": "Video analytics capacity",
+      "D01.2": "Supported media profiles",
+      "D01.3": "Event storage"
+    }
+  },
+  "D02": {
+    "path": "data/synthetic_documents/D02_Insight_Product_Datasheet.pdf",
+    "product": "RV-Insight",
+    "version": "2.0",
+    "access_level": "public",
+    "sha256": "b694563dbb5d2c44cfe73ae0137a19def41b75747093bf755bdaee422f7998bc",
+    "sections": {
+      "D02.1": "Store reporting limits",
+      "D02.2": "Report retention",
+      "D02.3": "Export options"
+    }
+  },
+  "D03": {
+    "path": "data/synthetic_documents/D03_Connect_Product_Datasheet.pdf",
+    "product": "RV-Connect",
+    "version": "2.0",
+    "access_level": "public",
+    "sha256": "e4ddb87a5750cf7bbd44e1e165c7dac0d4de80103fae52f8bf7751d50335434c",
+    "sections": {
+      "D03.1": "Subscription limits",
+      "D03.2": "Receiver contract",
+      "D03.3": "Delivery history"
+    }
+  },
+  "D04": {
+    "path": "data/synthetic_documents/D04_Edge_User_Manual.pdf",
+    "product": "RV-Edge",
+    "version": "2.0",
+    "access_level": "public",
+    "sha256": "c0edd4ec222356bdf617c8cab93f093bf2f62ed6db8c35ecf4c1efb2c9919fe3",
+    "sections": {
+      "D04.1": "Register a camera",
+      "D04.2": "Configure a counting line",
+      "D04.3": "Set an active schedule",
+      "D04.4": "Find a local event",
+      "D04.5": "Recover after an outage"
+    }
+  },
+  "D05": {
+    "path": "data/synthetic_documents/D05_Insight_User_Manual.pdf",
+    "product": "RV-Insight",
+    "version": "2.0",
+    "access_level": "public",
+    "sha256": "1e2b40cf0dac87b1f5345185669993fa09614ee5f61a0c5c4309bd55199148cc",
+    "sections": {
+      "D05.1": "Read the traffic dashboard",
+      "D05.2": "Choose a business date",
+      "D05.3": "Compare two entrances",
+      "D05.4": "Export daily traffic",
+      "D05.5": "Reconcile delayed events"
+    }
+  },
+  "D06": {
+    "path": "data/synthetic_documents/D06_Edge_Deployment_Guide.docx",
+    "product": "RV-Edge",
+    "version": "2.0",
+    "access_level": "public",
+    "sha256": "67a6edb857ee5cb245f8646bc3bc9405f2d67ff96e4683366c312f09a1a63ddf",
+    "sections": {
+      "D06.1": "Plan a store installation",
+      "D06.2": "Connect the recorder",
+      "D06.3": "Commission the entrance"
+    }
+  },
+  "D07": {
+    "path": "data/synthetic_documents/D07_Insight_Deployment_Guide.docx",
+    "product": "RV-Insight",
+    "version": "2.0",
+    "access_level": "public",
+    "sha256": "321852be98f114ba2f31ec641b8b6a217557a93a124793f68fd1aad9b8f82317",
+    "sections": {
+      "D07.1": "Create a private site",
+      "D07.2": "Pair an appliance",
+      "D07.3": "Validate the business day"
+    }
+  },
+  "D08": {
+    "path": "data/synthetic_documents/D08_Edge_Troubleshooting_Guide.docx",
+    "product": "RV-Edge",
+    "version": "2.0",
+    "access_level": "public",
+    "sha256": "309a52d182b715b92eaf21617afea9b7b995254c171a03f924e086ad314c9eff",
+    "sections": {
+      "D08.1": "Online with no frames",
+      "D08.2": "Live video without alerts",
+      "D08.3": "Duplicate entrance counts"
+    }
+  },
+  "D09": {
+    "path": "data/synthetic_documents/D09_Connect_Troubleshooting_Guide.docx",
+    "product": "RV-Connect",
+    "version": "2.0",
+    "access_level": "employee",
+    "sha256": "8492bf7a41417e158101548ef31ae11fe09dca1dd91c42792dc849191c3a1128",
+    "sections": {
+      "D09.1": "Trace an undelivered event",
+      "D09.2": "Review an exhausted delivery",
+      "D09.3": "Separate two latency sources"
+    }
+  },
+  "D10": {
+    "path": "data/synthetic_documents/D10_Insight_API_Reference.md",
+    "product": "RV-Insight",
+    "version": "2.0",
+    "access_level": "public",
+    "sha256": "e0f4d2259ba2e5ae7f89b069b3247f67783edb3133b2696fd3a37a00f1657135",
+    "sections": {
+      "D10.1": "Request a traffic export",
+      "D10.2": "Poll job status",
+      "D10.3": "Handle export errors",
+      "D10.4": "Read a CSV row"
+    }
+  },
+  "D11": {
+    "path": "data/synthetic_documents/D11_Connect_API_Reference.md",
+    "product": "RV-Connect",
+    "version": "2.0",
+    "access_level": "public",
+    "sha256": "10709c4836a6455f56cf043950a5ec27669408b8fd1fe2495e9d2384be42c0c2",
+    "sections": {
+      "D11.1": "Create a subscription",
+      "D11.2": "Activate the route",
+      "D11.3": "Receive a crossing",
+      "D11.4": "Inspect delivery attempts"
+    }
+  },
+  "D12": {
+    "path": "data/synthetic_documents/D12_Edge_Release_Notes.md",
+    "product": "RV-Edge",
+    "version": "1.0",
+    "access_level": "public",
+    "sha256": "496d0ec4449fd2090fb5d5e5b86225e30e76d81821a33ed8e3d48af578e51311",
+    "sections": {
+      "D12.1": "Legacy capacity baseline",
+      "D12.2": "Source registration",
+      "D12.3": "Legacy media",
+      "D12.4": "Offline behavior"
+    }
+  },
+  "D13": {
+    "path": "data/synthetic_documents/D13_Edge_Release_Notes.md",
+    "product": "RV-Edge",
+    "version": "2.0",
+    "access_level": "public",
+    "sha256": "5df38aae40840826c2c83f252a6f0ae87c6a39614acb01b6280f8ea2bb885e9a",
+    "sections": {
+      "D13.1": "Decoder update",
+      "D13.2": "Source inventory",
+      "D13.3": "Outbound queue",
+      "D13.4": "Acceptance checks"
+    }
+  },
+  "D14": {
+    "path": "data/synthetic_documents/D14_Connect_Delivery_FAQ.md",
+    "product": "RV-Connect",
+    "version": "2.0",
+    "access_level": "public",
+    "sha256": "d871c979e2164b4c9ba859dd9ad0b058380ec42e786511bcc8d0fa9185f891ea",
+    "sections": {
+      "D14.1": "When will Connect retry?",
+      "D14.2": "Does HTTP 400 trigger another request?",
+      "D14.3": "Why did the receiver process an event twice?",
+      "D14.4": "Why is an accepted event missing from a report?"
+    }
+  },
+  "D15": {
+    "path": "data/synthetic_documents/D15_Insight_Support_FAQ.md",
+    "product": "RV-Insight",
+    "version": "2.0",
+    "access_level": "employee",
+    "sha256": "b8b15108cd12427ba0de3834e6aa9738c390b30acf6180a713167cd8d117adbc",
+    "sections": {
+      "D15.1": "How do we tag a disputed report?",
+      "D15.2": "What does an empty interval mean?",
+      "D15.3": "Which sample should support retain?",
+      "D15.4": "When should a case be closed?"
+    }
+  }
+}
